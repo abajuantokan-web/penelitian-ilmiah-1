@@ -214,9 +214,21 @@ func seedDemoData() {
 		config.DB.Where("email = ?", "aksesoris@openpeo.com").First(&userAksesoris)
 
 		var sellerTenun, sellerKuliner, sellerAksesoris models.SellerProfile
-		config.DB.Where("user_id = ?", userTenun.ID).First(&sellerTenun)
-		config.DB.Where("user_id = ?", userKuliner.ID).First(&sellerKuliner)
-		config.DB.Where("user_id = ?", userAksesoris.ID).First(&sellerAksesoris)
+		if userTenun.ID != 0 {
+			config.DB.Where("user_id = ?", userTenun.ID).FirstOrCreate(&sellerTenun, models.SellerProfile{
+				UserID: userTenun.ID,
+			})
+		}
+		if userKuliner.ID != 0 {
+			config.DB.Where("user_id = ?", userKuliner.ID).FirstOrCreate(&sellerKuliner, models.SellerProfile{
+				UserID: userKuliner.ID,
+			})
+		}
+		if userAksesoris.ID != 0 {
+			config.DB.Where("user_id = ?", userAksesoris.ID).FirstOrCreate(&sellerAksesoris, models.SellerProfile{
+				UserID: userAksesoris.ID,
+			})
+		}
 
 		products := []models.Product{
 
