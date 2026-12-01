@@ -33,7 +33,7 @@ func main() {
 		log.Fatalf("❌ AutoMigrate failed: %v", err)
 	}
 	fmt.Println("✅ Database schema synchronized")
-
+	seedDemoData()
 	r := gin.Default()
 
 	r.Use(cors.New(cors.Config{
