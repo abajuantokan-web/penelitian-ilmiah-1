@@ -4,7 +4,7 @@
     <header :class="headerClass">
       <div class="container header-inner">
         <div class="logo">
-          <router-link to="/">OpenPeo</router-link>
+          <router-link to="/">Timur Punya</router-link>
         </div>
 
         <!-- Desktop nav -->
@@ -187,7 +187,7 @@
       <div class="container">
         <div class="footer-grid">
           <div class="footer-brand">
-            <p class="footer-brand-name">OpenPeo</p>
+            <p class="footer-brand-name">Timur Punya</p>
             <p class="footer-brand-desc">Platform pre-order premium untuk produk artisan Nusa Tenggara Timur. Menghubungkan pengrajin lokal dengan pecinta warisan budaya.</p>
           </div>
           <div class="footer-col">
@@ -218,7 +218,7 @@
           </div>
         </div>
         <div class="footer-bottom">
-          <p>&copy; 2026 OpenPeo. Hak Cipta Dilindungi.</p>
+          <p>&copy; 2026 Timur Punya. Hak Cipta Dilindungi.</p>
           <div class="footer-legal">
             <a href="#">Kebijakan Privasi</a>
             <a href="#">Syarat &amp; Ketentuan</a>
