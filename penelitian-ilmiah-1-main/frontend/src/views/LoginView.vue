@@ -4,7 +4,7 @@
     <div class="login-visual">
       <div class="login-visual__overlay"></div>
       <div class="login-visual__content">
-        <h1 class="login-visual__brand">OpenPeo</h1>
+        <h1 class="login-visual__brand">Timur Punya</h1>
         <p class="login-visual__tagline">Platform Pre-order Premium<br>Produk Autentik NTT</p>
         <div class="login-visual__motif">
           <svg viewBox="0 0 48 48" aria-hidden="true">
@@ -22,7 +22,7 @@
         <div class="login-header">
           <router-link to="/" class="login-back-link">← Kembali ke Beranda</router-link>
           <h2 class="login-title">{{ isRegisterMode ? 'Buat Akun Baru' : 'Selamat Datang' }}</h2>
-          <p class="login-subtitle">{{ isRegisterMode ? 'Bergabunglah dengan komunitas pecinta warisan NTT' : 'Masuk ke akun OpenPeo Anda' }}</p>
+          <p class="login-subtitle">{{ isRegisterMode ? 'Bergabunglah dengan komunitas pecinta warisan NTT' : 'Masuk ke akun Timur Punya Anda' }}</p>
         </div>
 
         
