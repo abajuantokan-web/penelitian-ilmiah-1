@@ -2,7 +2,7 @@
   <div class="tentang-page">
     <div class="tentang-header">
       <div class="container">
-        <h1>Tentang OpenPeo</h1>
+        <h1>Tentang Timur Punya</h1>
         <p>Lebih dari sekadar platform, kami adalah jembatan yang menghubungkan karya tangan autentik dengan apresiasi global.</p>
       </div>
     </div>
@@ -10,7 +10,7 @@
     <div class="container tentang-content">
       <section class="tentang-section">
         <h2>Cerita Kami</h2>
-        <p>OpenPeo lahir dari kecintaan kami terhadap warisan budaya Nusa Tenggara Timur. Kami menyadari bahwa banyak pengrajin lokal berbakat yang belum memiliki akses ke pasar yang lebih luas. Melalui platform ini, kami berkomitmen untuk melestarikan tradisi sekaligus memberdayakan komunitas pengrajin lokal dengan sistem pre-order yang adil dan berkelanjutan.</p>
+        <p>Timur Punya lahir dari kecintaan kami terhadap warisan budaya Nusa Tenggara Timur. Kami menyadari bahwa banyak pengrajin lokal berbakat yang belum memiliki akses ke pasar yang lebih luas. Melalui platform ini, kami berkomitmen untuk melestarikan tradisi sekaligus memberdayakan komunitas pengrajin lokal dengan sistem pre-order yang adil dan berkelanjutan.</p>
       </section>
 
       <section class="tentang-section">
