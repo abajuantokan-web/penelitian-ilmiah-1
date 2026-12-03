@@ -45,7 +45,7 @@
         </div>
         <div class="story-content">
           <h2 class="story-title">Menghubungkan Warisan & Masa Depan</h2>
-          <p class="story-text">OpenPeo hadir bukan sekadar sebagai platform belanja, melainkan sebagai jembatan yang menghubungkan karya tangan autentik para pengrajin Nusa Tenggara Timur dengan apresiasi global. Kami percaya setiap helaian benang dan setiap biji kopi memiliki cerita yang layak didengar dan dilestarikan.</p>
+          <p class="story-text">Timur Punya hadir bukan sekadar sebagai platform belanja, melainkan sebagai jembatan yang menghubungkan karya tangan autentik para pengrajin Nusa Tenggara Timur dengan apresiasi global. Kami percaya setiap helaian benang dan setiap biji kopi memiliki cerita yang layak didengar dan dilestarikan.</p>
           <router-link to="/koleksi" class="btn-primary story-btn">Eksplorasi Koleksi</router-link>
         </div>
       </div>
