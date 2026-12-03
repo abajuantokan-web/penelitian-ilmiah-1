@@ -3,7 +3,7 @@
     <div class="auth-container">
       <div class="auth-header">
         <h1>Buka Toko Gratis</h1>
-        <p>Jangkau pembeli di seluruh Indonesia dengan platform OpenPeo.</p>
+        <p>Jangkau pembeli di seluruh Indonesia dengan platform Timur Punya.</p>
       </div>
 
       <form @submit.prevent="handleRegisterSeller" class="auth-form">
