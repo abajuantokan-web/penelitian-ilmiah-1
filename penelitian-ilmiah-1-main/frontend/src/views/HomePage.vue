@@ -19,7 +19,7 @@
             </svg>
           </div>
           <div class="brand-text">
-            <span class="brand-name text-gradient">OpenPeo</span>
+            <span class="brand-name text-gradient">Timur Punya</span>
             <span class="brand-tagline">Pasar NTT</span>
           </div>
         </div>
@@ -93,9 +93,9 @@
     <section id="tentang" class="section-about">
       <div class="about-container">
         <div class="about-header">
-          <span class="badge badge-indigo">Tentang OpenPeo</span>
+          <span class="badge badge-indigo">Tentang Timur Punya</span>
           <h2 class="section-title text-display">Menghubungkan <span class="text-gradient">NTT</span> dengan Dunia</h2>
-          <p class="section-desc">OpenPeo adalah platform marketplace khusus yang menghubungkan pengrajin dan produsen lokal NTT dengan pembeli di seluruh Indonesia melalui sistem pre-order yang adil dan transparan.</p>
+          <p class="section-desc">Timur Punya adalah platform marketplace khusus yang menghubungkan pengrajin dan produsen lokal NTT dengan pembeli di seluruh Indonesia melalui sistem pre-order yang adil dan transparan.</p>
         </div>
         <div class="about-features">
           <div class="feature-card glass"><div class="feature-icon">🏝️</div><h3>Autentik NTT</h3><p>Produk langsung dari sumber terpercaya di Sumba, Manggarai, Flores, Kupang, dan Timor.</p></div>
@@ -107,7 +107,7 @@
 
     <footer class="footer">
       <div class="footer-container">
-        <div class="footer-brand"><span class="brand-name text-gradient">OpenPeo</span><p>© 2026 OpenPeo. Platform Marketplace Produk Tradisional NTT.</p></div>
+        <div class="footer-brand"><span class="brand-name text-gradient">Timur Punya</span><p>© 2026 Timur Punya. Platform Marketplace Produk Tradisional NTT.</p></div>
         <div class="footer-links"><span>Dibuat dengan ❤️ dari Nusa Tenggara Timur</span></div>
       </div>
     </footer>
