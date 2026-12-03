@@ -2,7 +2,7 @@
   <div class="koleksi-page">
     <div class="koleksi-header">
       <div class="container">
-        <h1>Koleksi Lengkap OpenPeo</h1>
+        <h1>Koleksi Lengkap Timur Punya</h1>
         <p>Jelajahi seluruh koleksi warisan Nusa Tenggara Timur, mulai dari tenun autentik, cita rasa lokal, hingga aksesoris tradisional.</p>
         
         <div class="search-container">
